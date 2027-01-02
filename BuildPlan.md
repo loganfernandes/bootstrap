@@ -1,6 +1,6 @@
 # The Dead System — Build Map
 
-A phase-by-phase plan for building the game. Open this when you sit down, pick the topmost unchecked box, do that one thing, commit, close the laptop. That's a good night
+A phase-by-phase plan for building the game. Open this when you sit down, pick the topmost unchecked box, do that one thing, commit, close the laptop. That's a good night.
 
 ---
 
